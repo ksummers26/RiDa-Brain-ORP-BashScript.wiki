@@ -1,0 +1,3 @@
+Welcome to the RiDa-Brain-ORP-BashScript wiki!
+
+First - import data to the server
